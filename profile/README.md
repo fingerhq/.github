@@ -43,6 +43,6 @@ Devis, factures, relances, justificatifs : ce qui vous attend après la journée
 
 <div align="center">
 
-**[fingerhq.com](https://fingerhq.com)** · [Démo](https://fingerhq.com/demo) · [Tarif](https://fingerhq.com/#tarif) · [LinkedIn](https://www.linkedin.com/company/fingerhq/) · [Facebook](https://www.facebook.com/profile.php?id=61598075552990) · [YouTube](https://www.youtube.com/@FingerHQ) · [Instagram](https://www.instagram.com/fingerhq_com/)
+**[fingerhq.com](https://fingerhq.com)** · [Démo](https://fingerhq.com/demo) · [Tarif](https://fingerhq.com/#tarif) · [LinkedIn](https://www.linkedin.com/company/fingerhq/) · [Facebook](https://www.facebook.com/profile.php?id=61598075552990) · [YouTube](https://www.youtube.com/@FingerHQ) · [Instagram](https://www.instagram.com/fingerhq_com/) · [Pinterest](https://www.pinterest.com/fingerhq_com/)
 
 </div>
